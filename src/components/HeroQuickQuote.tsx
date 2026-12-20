@@ -57,10 +57,10 @@ export default function HeroQuickQuote({
               <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Small Jobs Welcome (${company.minimumPrice} Min)
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Homeowners, HOAs & Investors
+              <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Homeowners, HOAs, General Contractors & Investors
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Zelle, Cards & Check Accepted
+              <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Zelle, Cash App, Credit Cards & Checks Accepted
             </span>
           </div>
         </div>

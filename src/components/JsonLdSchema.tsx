@@ -11,7 +11,7 @@ export default function JsonLdSchema() {
     telephone: company.phoneRaw,
     email: company.email,
     priceRange: "$$",
-    description: `${company.licenseLabel} (${company.licenseNumber}) providing fast-dispatch concrete crack repair, trip-hazard grinding, AC pads, resurfacing, and driveways across Broward and Palm Beach counties.`,
+    description: `${company.licenseLabel} (${company.licenseNumber}) providing fast-dispatch concrete crack repair, trip-hazard grinding, AC pads, resurfacing, and driveways across Miami-Dade, Broward and Palm Beach counties.`,
     hasCredential: {
       "@type": "EducationalOccupationalCredential",
       credentialCategory: "license",

@@ -22,7 +22,7 @@ export default function Footer() {
 
         <div>
           <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-3">
-            Quick-Turn Services
+            Concrete Services
           </h4>
           <ul className="space-y-2 text-sm">
             {services.map((s) => (
@@ -37,7 +37,7 @@ export default function Footer() {
 
         <div>
           <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-3">
-            Broward & Palm Beach Areas
+            Miami-Dade, Broward & Palm Beach Areas
           </h4>
           <ul className="grid grid-cols-2 gap-2 text-sm">
             {locations.map((loc) => (

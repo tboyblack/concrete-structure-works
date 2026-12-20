@@ -1,10 +1,11 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Phone, Camera, CheckCircle2, ArrowRight, MapPin, ShieldCheck } from "lucide-react";
 import { company, getSmsHref } from "@/data/company";
 import { services } from "@/data/services";
 import { locations } from "@/data/locations";
 import BeforeAfterGallery from "@/components/BeforeAfterGallery";
-import HeroQuickQuote from "@/components/HeroQuickQuote";
+import HeroQuickQuote from "@/components/HeroQuickQuote"; 
 
 export default function HomePage() {
   return (
@@ -19,7 +20,7 @@ export default function HomePage() {
 
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
               Fast Concrete Repairs, Resurfacing & Driveways in{" "}
-              <span className="text-amber-400">Broward & Palm Beach</span>
+              <span className="text-amber-400">Miami-Dade,Broward & Palm Beach</span>
             </h1>
 
             <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl">
@@ -47,13 +48,13 @@ export default function HomePage() {
 
             <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-300">
               <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Small Jobs Welcome ($250 Minimum)
+                <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Small Jobs Welcome ($450 Minimum)
               </span>
               <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Homeowners, HOAs & Investors
+                <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Homeowners, HOAs, General Contractors & Investors
               </span>
               <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Zelle, Cash App, Cards & Checks Accepted
+                <CheckCircle2 className="w-4 h-4 text-emerald-400" /> Zelle, Cash App, Credit Cards & Checks Accepted
               </span>
             </div>
           </div>
@@ -61,9 +62,11 @@ export default function HomePage() {
           {/* HERO IMAGE CARD */}
           <div className="md:col-span-5">
             <div className="relative rounded-2xl overflow-hidden border-2 border-slate-700 shadow-2xl bg-slate-800 aspect-4/3">
-              <img
+              <Image
                 src="/images/hero-crew-pour.jpg"
                 alt="Concrete Structure Works crew finishing concrete in South Florida"
+                fill
+                sizes="(min-width: 1024px) 42vw, 100vw"
                 className="w-full h-full object-cover"
               />
               <div className="absolute bottom-3 inset-x-3 bg-slate-950/90 backdrop-blur px-4 py-2.5 rounded-xl border border-slate-700 flex items-center gap-2.5">
@@ -96,13 +99,15 @@ export default function HomePage() {
               className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between"
             >
               <div>
-                <div className="relative aspect-[16/9] bg-slate-200">
-                  <img
-                    src={service.image}
+                <div className="relative aspect-video bg-slate-200">
+                  <Image
+                    src="/images/hero-crew-pour.jpg"
                     alt={`${service.title} in Broward and Palm Beach`}
-                    className="w-full h-full object-cover"
+                    fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                    className="object-cover"
                   />
-                  <span className="absolute top-2.5 left-2.5 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded bg-slate-950/85 text-amber-400">
+                  <span className="absolute top-2.5 left-2.5 z-10 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded bg-slate-950/85 text-amber-400">
                     {service.badge}
                   </span>
                   <span className="absolute bottom-2.5 right-2.5 text-xs font-extrabold px-2.5 py-1 rounded bg-emerald-600 text-white shadow">
@@ -147,7 +152,7 @@ export default function HomePage() {
       <section id="areas" className="bg-white border-t border-slate-200 py-12 px-4">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl font-extrabold text-slate-900">
-            Same-Day Dispatch Across Broward & Palm Beach
+            Same-Day Dispatch Across Miami-Dade, Broward & Palm Beach
           </h2>
           <p className="text-slate-600 mt-1 mb-6">
             Select your city for local service details and rapid scheduling.

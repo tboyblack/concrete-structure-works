@@ -17,8 +17,9 @@ export default function Navbar() {
 
         <nav className="hidden md:flex items-center gap-6 text-lg font-semibold text-slate-900">
           <Link href="/#services" className="hover:text-amber-800 transition">
-            Fast Services
+            Services
           </Link>
+          |
           <Link href="/#areas" className="hover:text-amber-800 transition">
             Service Areas
           </Link>
