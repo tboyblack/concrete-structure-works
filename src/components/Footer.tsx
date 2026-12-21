@@ -57,7 +57,7 @@ export default function Footer() {
 
       <div className="max-w-6xl mx-auto pt-6 text-xs text-slate-500 flex flex-wrap justify-between gap-2">
         <Suspense fallback={<span>Loading time…</span>}>
-        <span>© {new Date().getFullYear()} {company.name}. All rights reserved.</span>
+        <span>© 2026 {company.name}. All rights reserved.</span>
         </Suspense>
         <span>Call or Text Anytime: {company.phoneDisplay}</span>
       </div>
