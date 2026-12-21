@@ -101,7 +101,7 @@ export default function HomePage() {
               <div>
                 <div className="relative aspect-video bg-slate-200">
                   <Image
-                    src="/images/crack-repair.jpg"
+                    src={service.image}
                     alt={`${service.title} in Broward and Palm Beach`}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"

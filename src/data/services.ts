@@ -5,6 +5,7 @@ export interface ServiceItem {
   startingPrice: number;
   turnaround: string;
   badge: string;
+  image: string;
   summary: string;
   bullets: string[];
 }
@@ -17,6 +18,7 @@ export const services: ServiceItem[] = [
     startingPrice: 250,
     turnaround: "Same-Day / 2–4 Hours",
     badge: "Fast Dispatch",
+    image: "/images/crack-repair.jpg",
     summary:
       "Stop spreading driveway, sidewalk, and slab cracks before water and tree roots force a full replacement.",
     bullets: [
@@ -32,6 +34,7 @@ export const services: ServiceItem[] = [
     startingPrice: 250,
     turnaround: "Same-Day / 1–3 Hours",
     badge: "HOA & Code Ready",
+    image: "/images/grinding.jpg",
     summary:
       "Eliminate uneven concrete edges and city or HOA violation notices without tearing out entire walkway panels.",
     bullets: [
@@ -47,6 +50,7 @@ export const services: ServiceItem[] = [
     startingPrice: 350,
     turnaround: "Next-Day Pour",
     badge: "Code Compliant",
+    image: "/images/ac-pad.jpg",
     summary:
       "Heavy-duty, hurricane-rated poured concrete pads for HVAC units, pool equipment, and standby generators.",
     bullets: [
@@ -62,6 +66,7 @@ export const services: ServiceItem[] = [
     startingPrice: 1500,
     turnaround: "2–3 Days",
     badge: "Investor Favorite",
+    image: "/images/concrete-surface.jpg",
     summary:
       "Transform cracked, faded driveways and pool decks for a fraction of full replacement cost—no demolition mess.",
     bullets: [
@@ -77,6 +82,7 @@ export const services: ServiceItem[] = [
     startingPrice: 300,
     turnaround: "Same-Day / Next-Day",
     badge: "Clean Cuts",
+    image: "/images/concrete-cutting.jpg",
     summary:
       "Surgical wet-saw cutting for plumbing trenches, driveway aprons, and selective slab removals.",
     bullets: [
@@ -92,6 +98,7 @@ export const services: ServiceItem[] = [
     startingPrice: 2500,
     turnaround: "2–4 Days",
     badge: "Full Tear-Out & Pour",
+    image: "/images/driveway.jpg",
     summary:
       "Full tear-out, forming, rebar reinforcement, and clean broom or stamped concrete pours built for Florida weather.",
     bullets: [
