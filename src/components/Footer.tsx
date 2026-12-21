@@ -1,7 +1,11 @@
+'use client'
+
+
 import Link from "next/link";
 import { company } from "@/data/company";
 import { services } from "@/data/services";
 import { locations } from "@/data/locations";
+import { Suspense } from "react";
 
 export default function Footer() {
   return (
@@ -52,7 +56,9 @@ export default function Footer() {
       </div>
 
       <div className="max-w-6xl mx-auto pt-6 text-xs text-slate-500 flex flex-wrap justify-between gap-2">
+        <Suspense fallback={<span>Loading time…</span>}>
         <span>© {new Date().getFullYear()} {company.name}. All rights reserved.</span>
+        </Suspense>
         <span>Call or Text Anytime: {company.phoneDisplay}</span>
       </div>
     </footer>
