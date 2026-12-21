@@ -101,7 +101,7 @@ export default function HomePage() {
               <div>
                 <div className="relative aspect-video bg-slate-200">
                   <Image
-                    src="/images/hero-crew-pour.jpg"
+                    src="/images/crack-repair.jpg"
                     alt={`${service.title} in Broward and Palm Beach`}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
@@ -146,7 +146,7 @@ export default function HomePage() {
       </section>
 
       {/* FILTERABLE BEFORE & AFTER GALLERY */}
-      <BeforeAfterGallery />
+      {/* <BeforeAfterGallery /> */}
 
       {/* SERVICE AREAS HUB */}
       <section id="areas" className="bg-white border-t border-slate-200 py-12 px-4">
