@@ -7,7 +7,7 @@ export const company = {
   email: "quotes@concretestructureworks.com",
   licenseLabel: "Florida State Certified Building Contractor",
   licenseNumber: "CBC# 1269167", // Add your CBC number
-  serviceAreaHeadline: "Broward & Palm Beach Counties",
+  serviceAreaHeadline: "Miami-Dade, Broward & Palm Beach Counties",
   minimumPrice: 450,
   responseGuarantee: "Live Answer or 15-Minute Callback Guaranteed",
   smsQuoteTemplate:

@@ -20,7 +20,7 @@ export default function HomePage() {
 
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
               Fast Concrete Repairs, Resurfacing & Driveways in{" "}
-              <span className="text-amber-400">Miami-Dade,Broward & Palm Beach</span>
+              <span className="text-amber-400">Miami-Dade, Broward & Palm Beach</span>
             </h1>
 
             <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl">
@@ -38,7 +38,7 @@ export default function HomePage() {
                 Call Live: {company.phoneDisplay}
               </a>
               <a
-                href={getSmsHref()}
+                href={getSmsHref()} 
                 className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-base sm:text-md shadow-lg transition"
               >
                 <Camera className="w-5 h-5" />
@@ -85,7 +85,7 @@ export default function HomePage() {
       <section id="services" className="py-12 sm:py-16 px-4 max-w-6xl mx-auto">
         <div className="mb-8">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-            Get-In, Get-Out Concrete Services
+            Concrete Services
           </h2>
           <p className="text-slate-600 mt-1">
             Transparent starting prices and fast scheduling across South Florida.

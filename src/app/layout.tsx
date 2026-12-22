@@ -6,6 +6,7 @@ import StickyMobileCta from "@/components/StickyMobileCta";
 import Footer from "@/components/Footer";
 import { company } from "@/data/company";
 import JSONLdSchema from "@/components/JsonLdSchema";
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 
 export const metadata: Metadata = {
@@ -18,6 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body className="bg-slate-50 text-slate-900 antialiased">
         <JSONLdSchema />
+        <SpeedInsights />
         <TopTrustBar />
         <Navbar />
         <main>{children}</main>
